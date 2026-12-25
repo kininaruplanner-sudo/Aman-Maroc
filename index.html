@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'none'; form-action 'none'">
+<title>AMAN Maroc · Vérifiez avant de cliquer</title>
+<meta name="description" content="Repérez les signaux suspects dans vos SMS et messages.">
+<link rel="icon" href="assets/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+Arabic:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#verifier">Aller à la vérification</a>
+<header><nav class="wrap" aria-label="Navigation principale">
+<a class="brand" href="#accueil"><img src="assets/logo.svg" alt="AMAN Maroc" width="172" height="36"></a>
+<ul><li><a href="#accueil">Accueil</a></li><li><a href="#verifier">Vérifier un message</a></li><li><a href="#alertes">Alertes</a></li><li><a href="#conseils">Conseils</a></li><li><a href="#apropos">À propos</a></li></ul>
+</nav></header>
+<main>
+<section id="accueil" class="hero"><div class="wrap">
+<p class="ar" lang="ar" dir="rtl">أمان المغرب</p>
+<h1>Un doute sur un message ? Vérifions ensemble.</h1>
+<p>Identifiez les signaux suspects dans les SMS et messages que vous recevez. Protégez vos informations et adoptez les bons réflexes.</p>
+<a class="btn" href="#verifier">Vérifier un message</a>
+<p><strong>Vérifiez avant de cliquer.</strong></p>
+</div></section>
+
+<section id="verifier" class="wrap">
+<h2>Vérifier un message</h2>
+<p class="warn" id="warn">Ne collez jamais de mot de passe, de code bancaire ou de données personnelles. Masquez-les avant l’analyse.</p>
+<label for="msg">Message reçu</label>
+<textarea id="msg" dir="auto" rows="7" maxlength="5000" aria-describedby="warn err" autocomplete="off" spellcheck="false"></textarea>
+<p id="err" role="alert"></p>
+<button class="btn" id="go" type="button">Analyser le message</button>
+<button class="btn ghost" id="clear" type="button">Effacer</button>
+<noscript><p>Activez JavaScript pour analyser un message.</p></noscript>
+<div id="result" tabindex="-1" hidden>
+<p>Vous avez bien fait de vérifier.</p>
+<h3 id="level"></h3>
+<p id="summary"></p>
+<h4>Indices détectés</h4>
+<ul id="clues"></ul>
+<h4>Conseils pratiques</h4>
+<ul id="tips"></ul>
+<p><strong>Une absence de signal suspect ne garantit pas qu’un message est fiable.</strong></p>
+</div>
+</section>
+
+<section id="alertes" class="wrap">
+<h2>Arnaques courantes</h2>
+<p>Des scénarios types à connaître. Il ne s’agit pas d’alertes en temps réel.</p>
+<div class="grid">
+<article><h3>Faux colis</h3><p>Un SMS réclame de petits frais de livraison via un lien. Vérifiez le suivi sur le site officiel du transporteur.</p></article>
+<article><h3>Faux message bancaire</h3><p>On vous annonce un compte bloqué. Appelez votre banque au numéro inscrit sur votre carte.</p></article>
+<article><h3>Gain ou aide inattendue</h3><p>Un cadeau ou une prime vous attend, contre des informations ou des frais. Cherchez l’annonce sur un canal officiel.</p></article>
+<article><h3>Proche en difficulté</h3><p>Un « nouveau numéro » demande de l’argent en urgence. Rappelez votre proche à son numéro habituel.</p></article>
+</div>
+</section>
+
+<section id="conseils" class="wrap">
+<h2>Les bons réflexes</h2>
+<ul>
+<li>Ne partagez jamais vos codes confidentiels.</li>
+<li>Prenez le temps de contrôler cette demande, même si elle paraît urgente.</li>
+<li>Saisissez vous-même l’adresse officielle au lieu d’ouvrir un lien reçu.</li>
+<li>Si vous avez communiqué des données bancaires, contactez votre banque sans attendre.</li>
+</ul>
+</section>
+
+<section id="apropos" class="wrap">
+<h2>À propos</h2>
+<p>AMAN Maroc aide les internautes marocains à reconnaître les messages suspects. C’est un outil de sensibilisation, sans caractère officiel.</p>
+<h3>Confidentialité et limites</h3>
+<p>L’analyse se fait dans votre navigateur : votre message n’est ni envoyé ni enregistré, et aucun lien n’est ouvert. Elle cherche des mots et des formes connus, surtout en français, avec quelques expressions en arabe et en darija. Elle peut manquer une arnaque ou signaler un message légitime.</p>
+</section>
+</main>
+<footer><div class="wrap"><p><strong>AMAN Maroc · <span lang="ar" dir="rtl">أمان المغرب</span></strong></p><p>Vérifiez avant de cliquer.</p></div></footer>
+<script src="js/analyse.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
